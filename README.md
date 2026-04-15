@@ -5,6 +5,10 @@
 
 ---
 
+Alunos:  
+Gustavo Leite Gasperetti - 1961675  
+Eduardo Vinicius dos Santos Menezes - 1959642 
+
 ## 📋 Índice
 
 1. [Last Will and Testament (LWT)](#-last-will-and-testament-lwt)
