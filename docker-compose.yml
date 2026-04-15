@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:latest
+    container_name: mqtt-broker
+    ports:
+      - "1883:1883"   # Porta padrão MQTT (TCP)
+      - "9001:9001"   # Porta WebSockets (opcional, para clientes web)
+    volumes:
+      # Monta o arquivo de configuração local dentro do container
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+      # Volume para persistência das mensagens retidas (Retain Flag)
+      - mosquitto_data:/mosquitto/data
+      # Volume para logs persistentes
+      - mosquitto_logs:/mosquitto/log
+    restart: unless-stopped
+
+volumes:
+  mosquitto_data:
+  mosquitto_logs:
